@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+    <title>Landing Page -- Biblioteca da Fé</title>
+</head>
+
+<body>
+
+    <section id="sec01">
+        <header>
+            <img src="images/LogoBibliotecaFe.png" alt="Logomarca Aqui">
+            <h1>Bibilioteca da fé | Sua jornada pela Palavra começa em um lugar feito para ela.</h1>
+        </header>
+
+        <div id="divPrincipal1">
+            <div id="divOferta">
+                <h1>Bíblias com a melhor qualidade, milhares de doações e tudo num só lugar!</h1>
+            </div>
+
+            <button class="CTA" id="btnCta01">VISITE AGORA!</button>
+        </div>
+    </section>
+
+    <section id="sec02">
+        <div id="divPrincipal2">
+            <h1>Mais de mil envios por mês!</h1>
+
+            <div id="divDepoimento">
+                <p>Confira o depoimento em texto de um dos nossos clientes:</p>
+
+                <button onclick="abrirDiv()" class="CTA">Leia mais</button>
+            </div>
+
+            <div id="divAvaliacoes" class="oculto">
+                <img src="images/FtIdosa.png" alt="Foto da idosa sorrindo aqui">
+
+                <div>
+                    <h1>Maria da Silva</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In vel repellat, eveniet impedit deleniti, velit fugiat quae sit dolorum quaerat nulla dignissimos officiis veniam doloribus, asperiores reiciendis rem esse eaque.</p>
+                </div>
+            </div>
+        </div>
+
+        <img src="images/bibliaNaMesa.png" alt="Foto da bíblia em cima da mesa de vidro aqui" id="imgBibliaMesa">
+    </section>
+
+    <section id="sec03">
+        <div id="divMeta">
+            <h4>Confira a meta de doações desse mês!</h4>
+
+            <progress value="75" max="100"></progress>
+
+            <button class="CTA">VISITE AGORA!</button>
+        </div>
+
+        <div id="divPrincipal3">
+            <h1>Entre em contato!</h1>
+
+            <div class="campos">
+                <h1>Nome:</h1>
+                <input type="text">
+            </div>
+
+            <div class="campos">
+                <h1>Email:</h1>
+                <input type="email">
+            </div>
+
+            <button id="enviar">Envie!</button>
+        </div>
+    </section>
+
+    <footer>
+        <div>
+            <ul>
+                <li><a href="index.html">Perguntas Frequentes</a></li>
+                <li><a href="index.html">Termos de uso</a></li>
+                <li><a href="index.html">Central de ajuda</a></li>
+            </ul>
+
+            <h6>2026 &copy; Todos os direitos reservados</h6>
+        </div>
+
+        <img src="images/LogoBibliotecaFe.png" alt="Logomarca Aqui">
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,285 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+
+/*=============== Seção 1 ==========================================================================================*/
+#sec01 {
+    width: 100vw;
+    height: 150vh;
+    display: flex;
+    flex-direction: column;
+    background-image: url(images/landingPage.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-size: 1.5em;
+}
+
+#sec01 header {
+    width: 100%;
+    height: 30%;
+    display: flex;
+    align-items: center;
+    padding: 1%;
+    background-image: linear-gradient(#27379C, #2F9C6D);
+    opacity: 90%;
+}
+
+#sec01 header img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+#sec01 header h1 {
+    margin-left: 1%;
+    color: #D27C26;
+}
+
+#divPrincipal1 {
+    display: flex;
+    flex-direction: column;
+}
+
+#divOferta {
+    width: 30vw;
+    height: 30vh;
+    background-color: #D9D9D9;
+    opacity: 90%;
+    margin: 3%;
+    padding: 1%;
+}
+
+#divOferta h1 {
+    font-size: 1.5em;
+    font-weight: 900;
+}
+
+.CTA {
+    background-color: #D27C26;
+    border-radius: 50px;
+    color: #FFFFFF;
+    font-size: 1.7em;
+    font-weight: 700;
+    line-height: 50%;
+    border: 0;
+    opacity: 90%;
+}
+
+#btnCta01 {
+    width: 20vw;
+    height: 10vh;
+    align-self: flex-end;
+    margin: 3%;
+    font-size: 1.5em;
+}
+
+/*=============== Seção 2 ==========================================================================================*/
+
+#sec02 {
+    width: 100vw;
+    height: 150vh;
+    background-color: #369C93;
+    background-image: radial-gradient(RGBA(255, 255, 255, 0.2) 1.5px, transparent 1.5px);
+    background-size: 15px 20px;
+    padding: 2%;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+#imgBibliaMesa {
+    width: 70%;
+    height: 50%;
+    position: absolute;
+    left: 2%;
+    bottom: 23.34%;
+    z-index: 1;
+}
+
+#sec02 #divPrincipal2 {
+    width: 70%;
+    height: 45%;
+    background-color: rgba(217, 217, 217, 0.7);
+    z-index: 2;
+    align-self: flex-end;
+    padding: 2%;
+}
+
+#sec02 #divPrincipal2 h1 {
+    font-size: 2em;
+    font-weight: 900;
+    font-style: italic;
+    color: #D27C26;
+}
+
+#sec02 #divPrincipal2 #divDepoimento {
+    width: 70%;
+    display: flex;
+    justify-content: space-around;
+    background-color: #FFFFFF;
+}
+
+#sec02 #divPrincipal2 #divDepoimento p {
+    font-weight: 900;
+    font-style: italic;
+    color: #D27C26;
+}
+
+#sec02 #divPrincipal2 #divDepoimento button {
+    width: 17%;
+    height: 15px;
+    align-self: center;
+    background-color: #D27C26;
+    font-size: 1em;
+}
+
+.oculto {
+    opacity: 0;
+}
+
+#divAvaliacoes {
+    width: 70%;
+    height: 45vh;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+}
+
+#divAvaliacoes img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+#divAvaliacoes:last-child {
+    display: flex;
+    justify-content: space-between;
+}
+#divAvaliacoes:last-child h1{
+    margin-left: 2%;
+}
+#divAvaliacoes:last-child p {
+    margin-top: 5%;
+    margin-left: 2%;
+}
+
+
+/*=============== Seção 3 ==========================================================================================*/
+#sec03 {
+    width: 100vw;
+    height: 150vh;
+    background-color: #369C93;
+    background-image: radial-gradient(RGBA(255, 255, 255, 0.2) 1.5px, transparent 1.5px);
+    background-size: 15px 20px;
+    padding: 5%;
+    position: relative;
+    display: flex;
+}
+
+#sec03 #divPrincipal3 {
+    width: 50%;
+    height: 80%;
+    background-color: rgba(217, 217, 217, 1);
+    margin-left: 5%;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    color: #D27C26;
+    font-style: italic;
+    font-weight: 900;
+    font-size: 1.5em;
+}
+
+.campos {
+    width: 100%;
+    height: 25%;
+    margin-top: 10%;
+    display: flex;
+}
+
+.campos input {
+    width: 25vw;
+    height: 100%;
+    margin-left: 10%;
+    padding: 1%;
+    font-size: 30px;
+}
+
+#sec03 #divPrincipal3 button {
+    width: 40%;
+    height: 25%;
+    align-self: flex-end;
+    margin-top: 15%;
+    background-color: #a0a0a0;
+    color: #FFFFFF;
+    font-size: 2em;
+}
+
+#divMeta {
+    width: 40%;
+    height: 30%;
+    background-color: rgba(217, 217, 217, 0.7);
+    align-self: center;
+    padding: 2%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 1.5em;
+    color: #D27C26;
+    font-style: italic;
+}
+
+#divMeta button {
+    width: 50%;
+    height: 15%;
+    align-self: flex-start;
+    font-size: 1em;
+}
+
+#divMeta progress {
+    width: 80%;
+    height: 20%;
+}
+
+/*=============== Rodapé ==========================================================================================*/
+
+footer {
+    width: 100vw;
+    height: 50vh;
+    background-image: linear-gradient(#2F9C6D, #27379C);
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.7em;
+    color: #FFFFFF;
+    padding: 2%;
+}
+
+footer div {
+    width: 30%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 2%;
+}
+
+footer ul li {
+    margin-bottom: 5%;
+}
+
+footer a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+footer img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 1px solid black;
+    align-self: flex-end;
+}
